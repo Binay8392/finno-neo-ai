@@ -1,0 +1,20 @@
+# Node and build artifacts
+node_modules/
+*/node_modules/
+dist/
+build/
+.turbo/
+
+# Env and local config
+.env
+*.env.local
+*.log
+
+# Vite/coverage
+.vite/
+coverage/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
